@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3l0139_001.yaml, hash: 'sha256:1e6d53585aed8c5f0570d4221b862048aba3e84b69b44c5471e4e56f2e0bfbe9'}
+  - {seq: 1, filename: KR3l0139_001.yaml, hash: 'sha256:1774b3fe165709d8e5faa146d94e8d2fd2a036c44c9bd0f4d346a83e572e31d6'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3l0139_001.markers.yaml, hash: 'sha256:ad52b0b2ebaa8e06a7725b8c89aa4453b5d03f055f633868f835cd23ff9468fc'}
+  - {seq: 1, role: markers, filename: assets/KR3l0139_001.markers.yaml, hash: 'sha256:b35ea338b8d3b658a24efd6408fa81ee49526f21a72201b99f7820b0389f2ece'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,7 +31,4 @@ table_of_contents:
   label: 泰山生令記
   type: section
   level: 1
-hash: sha256:41de3b8f06445ead8ed96a62ce11503a6686b3b90c72cd3ba52c845cebad1a9a
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:8c55e453f464d6daef92a6b692775fca1049d46318165718561f774c9ea0ac52
