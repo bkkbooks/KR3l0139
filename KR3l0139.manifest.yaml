@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3l0139/v1
 canonical_location: https://kanripo.org/bkk/KR3l0139/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 泰山生令說
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3l0139_001.yaml, hash: 'sha256:1774b3fe165709d8e5faa146d94e8d2fd2a036c44c9bd0f4d346a83e572e31d6'}
+  - {seq: 1, filename: KR3l0139_001.yaml, hash: 'sha256:edcaa6f1f4798b0ee25b232214eb7e667a7983e03f99706b8e9c5358adf32103'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3l0139_001.markers.yaml, hash: 'sha256:b35ea338b8d3b658a24efd6408fa81ee49526f21a72201b99f7820b0389f2ece'}
+  - {seq: 1, role: markers, filename: assets/KR3l0139_001.markers.yaml, hash: 'sha256:12e6ef9bd2e237fb67e3771fe5665445ce316d16e198aed410c23993a665b3c6'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,4 +31,7 @@ table_of_contents:
   label: 泰山生令記
   type: section
   level: 1
-hash: sha256:8c55e453f464d6daef92a6b692775fca1049d46318165718561f774c9ea0ac52
+hash: sha256:aad99d1d26b82e0c6d34c6a22db98994fafe12a3a1ca5e84f8e73e9d61d14231
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
